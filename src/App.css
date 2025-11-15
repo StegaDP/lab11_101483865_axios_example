@@ -1,0 +1,77 @@
+#root {
+  width: 100%;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.person-list {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.person-list-title {
+    background-color: darkgreen;
+    color: black;
+    font-weight: 400;
+    padding: 1%;
+    margin: 0 0 10px;
+    width: 100%;
+}
+
+.person-card-title {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    margin-left: 10px;
+    padding-top: 10px;
+    font-weight: 600;
+}
+
+.person-card {
+    color: black;
+    width: 99%;
+    background-color: #14A2B8;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+.person-card-image-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.person-card-image-card > img {
+    border-radius: 50%;
+}
+
+.person-card-details-btn {
+    color: white;
+    background-color: #037BFF;
+    text-decoration: none;
+    border-radius: 4px;
+    padding: 5px 10px;
+}
+
+.person-card-content {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+
+}
+
+.person-card-info {
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 15px;
+    margin-top: 15px;
+}
